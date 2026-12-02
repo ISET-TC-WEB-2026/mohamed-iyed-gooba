@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Commande – Gooba Shop</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header>
+  <a class="logo" href="index.html"><img src="images/01.jpg" alt="Gooba Lighting"></a>
+  <nav>
+    <a href="index.html">Accueil</a><a href="catalogue.html">Catalogue</a>
+    <a href="panier.html">Panier (<span id="compteur">0</span>)</a>
+    <span id="nav-bonjour" hidden>Bonjour <span id="nav-prenom"></span></span>
+    <a id="nav-login" href="login.html">Connexion</a><a id="nav-logout" href="logout.html" hidden>Déconnexion</a>
+  </nav>
+</header>
+<main><h1>Commande</h1><p id="recap" class="intro"></p>
+<form id="cmd">
+<label>Nom <input name="nom" required minlength="2" autocomplete="family-name"></label>
+<label>Prénom <input name="prenom" required minlength="2" autocomplete="given-name"></label>
+<label>E-mail <input type="email" name="email" required autocomplete="email"></label>
+<label>Téléphone <input type="tel" name="tel" required pattern="\+?[0-9 ]{8,15}" title="8 à 15 chiffres" autocomplete="tel"></label>
+<label>Adresse de livraison <textarea name="adr" required minlength="10" rows="3"></textarea></label>
+<fieldset><legend>Mode de livraison</legend><label><input type="radio" name="livraison" value="standard" checked> Standard (3 à 5 jours)</label><label><input type="radio" name="livraison" value="express"> Express (24 à 48 h, 15 TND)</label></fieldset>
+<fieldset><legend>Paiement (fictif)</legend><label><input type="radio" name="paiement" value="carte" checked> Carte bancaire</label><label><input type="radio" name="paiement" value="livraison"> Paiement à la livraison</label></fieldset>
+<button>Valider la commande</button></form></main><footer>© 2026 Gooba Shop – World of light</footer>
+<script src="js/script.js"></script></body></html>

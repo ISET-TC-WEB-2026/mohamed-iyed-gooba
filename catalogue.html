@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catalogue – Gooba Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html"><img src="images/01.jpg" alt="Gooba Lighting"></a>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a class="actif" href="catalogue.html">Catalogue</a>
+      <a href="panier.html">Panier (<span id="compteur">0</span>)</a>
+      <span id="nav-bonjour" hidden>Bonjour <span id="nav-prenom"></span></span>
+      <a id="nav-login" href="login.html">Connexion</a>
+      <a id="nav-logout" href="logout.html" hidden>Déconnexion</a>
+    </nav>
+  </header>
+  <main>
+    <h1>Catalogue</h1>
+    <div class="filtres">
+      <input id="q" type="search" placeholder="Rechercher une lampe…" aria-label="Recherche">
+      <select id="cat" aria-label="Catégorie">
+        <option value="">Toutes les catégories</option>
+        <option value="Plafond">Plafond</option>
+        <option value="Sol">Sol</option>
+        <option value="Lecture">Lecture</option>
+        <option value="Chambre">Chambre</option>
+        <option value="Mur">Mur</option>
+      </select>
+    </div>
+    <div class="grille" id="grille">
+      <article class="carte">
+        <a href="produit.html?id=1"><img src="images/pen1.jpg" alt="Suspension Aura"></a>
+        <h3>Suspension Aura</h3><p class="cat">Plafond</p><p class="prix">189.9 TND</p>
+        <button class="btn ajouter-panier" type="button" data-id="1">Ajouter au panier</button>
+      </article>
+      <article class="carte">
+        <a href="produit.html?id=2"><img src="images/orb.jpg" alt="Plafonnier Lune"></a>
+        <h3>Plafonnier Lune</h3><p class="cat">Plafond</p><p class="prix">129 TND</p>
+        <button class="btn ajouter-panier" type="button" data-id="2">Ajouter au panier</button>
+      </article>
+      <article class="carte">
+        <a href="produit.html?id=3"><img src="images/floor-wood.jpg" alt="Lampadaire Arc"></a>
+        <h3>Lampadaire Arc</h3><p class="cat">Sol</p><p class="prix">249 TND</p>
+        <button class="btn ajouter-panier" type="button" data-id="3">Ajouter au panier</button>
+      </article>
+      <article class="carte">
+        <a href="produit.html?id=4"><img src="images/sculpt1.jpg" alt="Lampe Totem"></a>
+        <h3>Lampe Totem</h3><p class="cat">Sol</p><p class="prix">159.5 TND</p>
+        <button class="btn ajouter-panier" type="button" data-id="4">Ajouter au panier</button>
+      </article>
+      <article class="carte">
+        <a href="produit.html?id=5"><img src="images/reading.jpg" alt="Liseuse Flex"></a>
+        <h3>Liseuse Flex</h3><p class="cat">Lecture</p><p class="prix">59 TND</p>
+        <button class="btn ajouter-panier" type="button" data-id="5">Ajouter au panier</button>
+      </article>
+      <article class="carte">
+        <a href="produit.html?id=6"><img src="images/floor-rgb.jpg" alt="Lampe Studio"></a>
+        <h3>Lampe Studio</h3><p class="cat">Lecture</p><p class="prix">79.9 TND</p>
+        <button class="btn ajouter-panier" type="button" data-id="6">Ajouter au panier</button>
+      </article>
+      <article class="carte">
+        <a href="produit.html?id=7"><img src="images/star.jpg" alt="Veilleuse Nuage"></a>
+        <h3>Veilleuse Nuage</h3><p class="cat">Chambre</p><p class="prix">35 TND</p>
+        <button class="btn ajouter-panier" type="button" data-id="7">Ajouter au panier</button>
+      </article>
+      <article class="carte">
+        <a href="produit.html?id=8"><img src="images/bedside-gold.jpg" alt="Lampe de chevet Bulle"></a>
+        <h3>Lampe de chevet Bulle</h3><p class="cat">Chambre</p><p class="prix">69 TND</p>
+        <button class="btn ajouter-panier" type="button" data-id="8">Ajouter au panier</button>
+      </article>
+      <article class="carte">
+        <a href="produit.html?id=9"><img src="images/bth.jpg" alt="Applique Ligne"></a>
+        <h3>Applique Ligne</h3><p class="cat">Mur</p><p class="prix">99 TND</p>
+        <button class="btn ajouter-panier" type="button" data-id="9">Ajouter au panier</button>
+      </article>
+      <article class="carte">
+        <a href="produit.html?id=10"><img src="images/03.jpg" alt="Applique Soleil"></a>
+        <h3>Applique Soleil</h3><p class="cat">Mur</p><p class="prix">115.5 TND</p>
+        <button class="btn ajouter-panier" type="button" data-id="10">Ajouter au panier</button>
+      </article>
+    </div>
+    <p id="aucun-resultat" class="intro" hidden>Aucun produit ne correspond à votre recherche.</p>
+  </main>
+  <footer>© 2026 Gooba Shop – World of light</footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

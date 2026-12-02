@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gooba Shop – World of light</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html"><img src="images/01.jpg" alt="Gooba Lighting"></a>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="catalogue.html">Catalogue</a>
+      <a href="panier.html">Panier (<span id="compteur">0</span>)</a>
+      <span id="nav-bonjour" hidden>Bonjour <span id="nav-prenom"></span></span>
+      <a id="nav-login" href="login.html">Connexion</a>
+      <a id="nav-logout" href="logout.html" hidden>Déconnexion</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>World of light</h1>
+      <a class="btn" href="catalogue.html">Découvrir la collection</a>
+    </section>
+    <section>
+      <h2>Nos catégories</h2>
+      <p class="intro">Plafond, sol, lecture, chambre ou mur : chaque luminaire a son rôle dans la maison.</p>
+      <div class="cats" id="cats">
+        <a href="catalogue.html?cat=Plafond"><img src="images/ceiling.jpg" alt="Suspensions"><span>Plafond</span></a>
+        <a href="catalogue.html?cat=Sol"><img src="images/floor-wood.jpg" alt="Lampadaire"><span>Sol</span></a>
+        <a href="catalogue.html?cat=Lecture"><img src="images/reading.jpg" alt="Lampe de lecture"><span>Lecture</span></a>
+        <a href="catalogue.html?cat=Chambre"><img src="images/star.jpg" alt="Veilleuse"><span>Chambre</span></a>
+        <a href="catalogue.html?cat=Mur"><img src="images/03.jpg" alt="Applique murale"><span>Mur</span></a>
+      </div>
+    </section>
+    <section>
+      <h2>Produits à la une</h2>
+      <div class="grille" id="vedette">
+        <article class="carte">
+          <a href="produit.html?id=1"><img src="images/pen1.jpg" alt="Suspension Aura"></a>
+          <h3>Suspension Aura</h3><p class="cat">Plafond</p><p class="prix">189.9 TND</p>
+          <button class="btn ajouter-panier" type="button" data-id="1">Ajouter au panier</button>
+        </article>
+        <article class="carte">
+          <a href="produit.html?id=2"><img src="images/orb.jpg" alt="Plafonnier Lune"></a>
+          <h3>Plafonnier Lune</h3><p class="cat">Plafond</p><p class="prix">129 TND</p>
+          <button class="btn ajouter-panier" type="button" data-id="2">Ajouter au panier</button>
+        </article>
+        <article class="carte">
+          <a href="produit.html?id=3"><img src="images/floor-wood.jpg" alt="Lampadaire Arc"></a>
+          <h3>Lampadaire Arc</h3><p class="cat">Sol</p><p class="prix">249 TND</p>
+          <button class="btn ajouter-panier" type="button" data-id="3">Ajouter au panier</button>
+        </article>
+        <article class="carte">
+          <a href="produit.html?id=4"><img src="images/sculpt1.jpg" alt="Lampe Totem"></a>
+          <h3>Lampe Totem</h3><p class="cat">Sol</p><p class="prix">159.5 TND</p>
+          <button class="btn ajouter-panier" type="button" data-id="4">Ajouter au panier</button>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 Gooba Shop – World of light</footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

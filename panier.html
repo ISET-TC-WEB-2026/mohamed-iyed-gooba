@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Panier – Gooba Shop</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header>
+  <a class="logo" href="index.html"><img src="images/01.jpg" alt="Gooba Lighting"></a>
+  <nav>
+    <a href="index.html">Accueil</a><a href="catalogue.html">Catalogue</a>
+    <a href="panier.html">Panier (<span id="compteur">0</span>)</a>
+    <span id="nav-bonjour" hidden>Bonjour <span id="nav-prenom"></span></span>
+    <a id="nav-login" href="login.html">Connexion</a><a id="nav-logout" href="logout.html" hidden>Déconnexion</a>
+  </nav>
+</header>
+<main><h1>Mon panier</h1>
+<div class="defil"><table><thead><tr><th>Produit</th><th>Prix</th><th>Quantité</th><th>Sous-total</th><th></th></tr></thead><tbody id="lignes"></tbody></table></div>
+<p>Sous-total : <strong id="st"></strong></p><p>Livraison standard : <strong id="lv"></strong> <small>(offerte dès 300 TND)</small></p><p>Total : <strong id="total"></strong></p>
+<a class="btn" href="commande.html">Passer la commande</a></main><footer>© 2026 Gooba Shop – World of light</footer>
+<script src="js/script.js"></script></body></html>

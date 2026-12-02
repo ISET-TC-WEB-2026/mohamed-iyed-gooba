@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Connexion – Gooba Shop</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header>
+  <a class="logo" href="index.html"><img src="images/01.jpg" alt="Gooba Lighting"></a>
+  <nav>
+    <a href="index.html">Accueil</a><a href="catalogue.html">Catalogue</a>
+    <a href="panier.html">Panier (<span id="compteur">0</span>)</a>
+    <span id="nav-bonjour" hidden>Bonjour <span id="nav-prenom"></span></span>
+    <a id="nav-login" href="login.html">Connexion</a><a id="nav-logout" href="logout.html" hidden>Déconnexion</a>
+  </nav>
+</header>
+<main class="auth"><h1 id="titre">Connexion</h1>
+<form id="login">
+<label>E-mail <input type="email" name="email" required autocomplete="email"></label>
+<label>Mot de passe <input type="password" name="mdp" required minlength="6" autocomplete="current-password"></label>
+<p class="err" id="e1" role="alert"></p>
+<button>Se connecter</button></form>
+<form id="signup" hidden>
+<label>Prénom <input name="prenom" required minlength="2" autocomplete="given-name"></label>
+<label>Nom <input name="nom" required minlength="2" autocomplete="family-name"></label>
+<label>E-mail <input type="email" name="email" required autocomplete="email"></label>
+<label>Mot de passe (6 caractères minimum) <input type="password" name="mdp" required minlength="6" autocomplete="new-password"></label>
+<p class="err" id="e2" role="alert"></p>
+<button>Créer mon compte</button></form>
+<p><a href="#" id="bascule">Pas de compte ? Créer un compte</a></p></main><footer>© 2026 Gooba Shop – World of light</footer>
+<script src="js/script.js"></script></body></html>
