@@ -88,7 +88,19 @@ document.addEventListener('DOMContentLoaded', function () {
 
   /* ---------- 4. Panier ---------- */
   function lirePanier() {
-    return lire('panier', []);
+    const panier = lire('panier', []);
+    if (panier.length !== undefined) {
+      return panier;
+    }
+    const panierConverti = [];
+    produits.forEach(function (p) {
+      const qte = parseFloat(panier[p.id]);
+      if (!isNaN(qte) && qte > 0) {
+        panierConverti.push({ id: p.id, qte: qte });
+      }
+    });
+    ecrire('panier', panierConverti);
+    return panierConverti;
   }
 
   function nombreArticles() {
@@ -154,7 +166,7 @@ document.addEventListener('DOMContentLoaded', function () {
   document.querySelectorAll('.ajouter-panier').forEach(function (bouton) {
     bouton.addEventListener('click', function () {
       ajouterAuPanier(parseFloat(bouton.getAttribute('data-id')));
-      bouton.textContent = 'Ajouté ✔';
+      bouton.textContent = 'Ajouté au panier ✔';
     });
   });
 
@@ -210,6 +222,7 @@ document.addEventListener('DOMContentLoaded', function () {
       const bouton = creer('button', 'Ajouter au panier', 'btn');
       bouton.addEventListener('click', function () {
         ajouterAuPanier(p.id);
+        bouton.textContent = 'Ajouté au panier ✔';
         message.textContent = p.nom + ' a été ajouté au panier.';
       });
       fiche.appendChild(bouton);
